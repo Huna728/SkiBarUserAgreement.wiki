@@ -1,4 +1,4 @@
-Welcome to 《Ski bar》 app;
+Welcome to 《BubblePP》 app;
 Love circle-App Privacy Agreement
 
 important hint:
@@ -151,4 +151,4 @@ Seven, other
 2. The place where this clause was signed is Shanghai, the People's Republic of China.
 3. The establishment, effectiveness, performance, interpretation and dispute resolution of these terms shall be governed by the laws of the mainland of the People's Republic of China.
 If there is any dispute or dispute between you and your confidant, you should first settle it through friendly negotiation; if the negotiation is unsuccessful, both parties agree to submit the dispute or dispute to the people’s court with jurisdiction where these terms are signed for settlement;
-If you encounter any problems, please contact us by email: pu9s6ks0kl@icloud.com
+If you encounter any problems, please contact us by email: jpf5spg.n5@icloud.com
