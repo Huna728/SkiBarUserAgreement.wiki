@@ -1,4 +1,4 @@
-Langda-App Privacy Agreement
+Fresh archery-App Privacy Agreement
 
 important hint:
 Please read the following terms carefully and confirm that you have fully understood the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property terms, applicable law and dispute resolution terms.
